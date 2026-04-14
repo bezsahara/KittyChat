@@ -1,0 +1,30 @@
+{
+  "youAreRegistered": "Now you are registered!",
+  "wrongPass": "Wrong password!",
+  "wrongRegistration": "You need to register first to interact with the bot. Send `/start [pass]`",
+  "aboutMe@var": "Hi, {name}. Your id: {id:Long}. Tokens left: {now:Long}/{max:Long}",
+  "changeLangQ": "Choose which language you want!",
+  "langName": "English",
+  "newLang": "Changed to English",
+  "convNotStarted": "You do not have an active conversation! Start it with /talk",
+  "groupMediaNotSupported": "Several images in one message are not supported! Send one photo per message.",
+  "generatingResp": "AI is generating response, wait ....",
+  "cancel": "Cancel",
+  "cannotCancelResp": "Cannot cancel this response!",
+  "cancelled": "Response cancelled!",
+  "respInProgress": "You need to wait until response is created! You can cancel it if u want",
+  "thinkEnabled": "You enabled thinking mode. To cancel it send /cancel_think",
+  "thinkCancelled": "You cancelled thinking mode.",
+  "respCancelTry": "There is nothing to cancel",
+  "commands.comm": [
+    {"name": "/think", "des": "Enable thinking mode"},
+    {"name": "/me", "des": "Show your details"},
+    {"name": "/lang", "des": "Change language"},
+    {"name":  "/stop", "des": "Stop the conversation"},
+    {"name": "/talk", "des": "Start new conversation"}
+  ],
+  "convAlreadyStarted": "You already have an active conversation! You can cancel it with /stop",
+  "convBegin": "Conversation began, send messages or photos (up to 3 per message). And patently wait for AI replies!",
+  "convStop": "Conversation is stopped! To restart it send /talk",
+  "outOfTokens": "You have used up your tokens! Come back later."
+}
