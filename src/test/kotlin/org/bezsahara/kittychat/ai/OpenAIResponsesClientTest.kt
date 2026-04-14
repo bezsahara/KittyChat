@@ -135,5 +135,6 @@ class OpenAIResponsesClientTest {
                 )
             }
         }
+        Unit
     }
 }
